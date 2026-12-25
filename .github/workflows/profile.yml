@@ -1,0 +1,66 @@
+name: Profile images
+
+# Draws the project card and the contribution snake, and stores them on the
+# "output" branch. Pull requests only draw them, so nothing goes live.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Draw the project card
+        run: python3 card/render.py dist
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Draw the snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#22c3e6&color_dots=#1a2030,#1e3a8a,#2563eb,#3b82f6,#a3c7ff
+            dist/snake-light.svg?color_snake=#0891b2&color_dots=#e6edfb,#bcd2fb,#7ba6f5,#3b82f6,#1d4ed8
+
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: profile-images
+          path: dist
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: draw
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: profile-images
+          path: dist
+
+      - name: Replace the output branch
+        working-directory: dist
+        run: |
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Update profile images"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output
