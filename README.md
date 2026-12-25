@@ -19,19 +19,18 @@ CTO at [Asinnah](https://asinnah.com/en), where I build the backends of its Acad
 </picture>
 </a>
 
-Adds subtitles, audio, chapters and attachments to whole batches of videos at once. Runs on Windows and Linux.
+Adds subtitles, audio, chapters and attachments to whole batches of videos. For Windows and Linux.
 
 ### Tech stack
 
 <p>
-  <img src="assets/icons/python.svg" width="36" height="36" alt="Python" title="Python">&nbsp;&nbsp;&nbsp;
-  <img src="assets/icons/fastapi.svg" width="36" height="36" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;&nbsp;
-  <img src="assets/icons/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;&nbsp;
-  <img src="assets/icons/sqlalchemy.svg" width="36" height="36" alt="SQLAlchemy" title="SQLAlchemy">&nbsp;&nbsp;&nbsp;
-  <img src="assets/icons/redis.svg" width="36" height="36" alt="Redis" title="Redis">&nbsp;&nbsp;&nbsp;
-  <img src="assets/icons/rabbitmq.svg" width="36" height="36" alt="RabbitMQ" title="RabbitMQ">&nbsp;&nbsp;&nbsp;
-  <img src="assets/icons/docker.svg" width="36" height="36" alt="Docker" title="Docker">&nbsp;&nbsp;&nbsp;
-  <img src="assets/icons/qt.svg" width="36" height="36" alt="Qt" title="Qt">
+  <img src="assets/icons/python.svg" width="32" height="32" alt="Python" title="Python">&nbsp;&nbsp;
+  <img src="assets/icons/fastapi.svg" width="32" height="32" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;
+  <img src="assets/icons/postgresql.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;
+  <img src="assets/icons/redis.svg" width="32" height="32" alt="Redis" title="Redis">&nbsp;&nbsp;
+  <img src="assets/icons/rabbitmq.svg" width="32" height="32" alt="RabbitMQ" title="RabbitMQ">&nbsp;&nbsp;
+  <img src="assets/icons/docker.svg" width="32" height="32" alt="Docker" title="Docker">&nbsp;&nbsp;
+  <img src="assets/icons/qt.svg" width="32" height="32" alt="Qt" title="Qt">
 </p>
 
 <picture>
