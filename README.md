@@ -1,58 +1,45 @@
-# Hi, I'm Yasser 👋
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Yasser Milato, Software Engineer">
+</picture>
+</p>
 
-Backend developer with a passion for clean architecture, automation, and tools that actually ship.
+I build backends, desktop apps and Telegram bots, from the first design to deployment.<br>
+CTO at [Asinnah](https://asinnah.com/en), where I build the backends of its Academy and VPN. Open to freelance work.
 
----
+<a href="https://yaser01.dev/"><img src="assets/btn-website.svg" height="40" alt="Website: yaser01.dev"></a>
+<a href="https://yaser01.dev/assets/Yasser-Milato-en.pdf"><img src="assets/btn-cv.svg" height="40" alt="Download CV"></a>
+<a href="https://t.me/yaser01"><img src="assets/btn-telegram.svg" height="40" alt="Telegram"></a>
 
-## 🛠️ What I Do
+### Featured project
 
-- **Backend Development** — FastAPI, SQLAlchemy, PostgreSQL, async Python
-- **Desktop GUIs** — PySide6/Qt
-- **Bots & Automation** — Telegram bots, e-commerce workflows
-- **Open Source** — Creator of [MKV Muxing Batch GUI](https://github.com/yaser01/mkv-muxing-batch-gui) ⭐
+<p>
+<a href="https://github.com/yaser01/mkv-muxing-batch-gui">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaser01/yaser01/output/mkv-dark.svg">
+  <img src="https://raw.githubusercontent.com/yaser01/yaser01/output/mkv-light.svg" width="100%" alt="MKV Muxing Batch GUI, with its downloads and GitHub stars">
+</picture>
+</a>
+</p>
 
----
+Adds subtitles, audio, chapters and attachments to whole batches of videos. For Windows and Linux.
 
-## 💼 Currently
+### Tech stack
 
-Working as a Backend Developer at **[Asinnah](https://asinnah.com/en)** — a Syria-based software company building scalable digital products including an online learning platform, VPN service, and ad management tools.
+<p>
+  <img src="assets/icons/python.svg" width="32" height="32" alt="Python" title="Python">&nbsp;&nbsp;
+  <img src="assets/icons/fastapi.svg" width="32" height="32" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;
+  <img src="assets/icons/postgresql.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;
+  <img src="assets/icons/redis.svg" width="32" height="32" alt="Redis" title="Redis">&nbsp;&nbsp;
+  <img src="assets/icons/rabbitmq.svg" width="32" height="32" alt="RabbitMQ" title="RabbitMQ">&nbsp;&nbsp;
+  <img src="assets/icons/docker.svg" width="32" height="32" alt="Docker" title="Docker">&nbsp;&nbsp;
+  <img src="assets/icons/qt.svg" width="32" height="32" alt="Qt" title="Qt">
+</p>
 
-Also available for **freelance** backend & automation projects.
-
----
-
-## 🧰 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📌 Highlights
-
-- 🕷️ Web scraping & data extraction
-- 🤖 Built production Telegram bots for e-commerce clients
-- 🌐 Bilingual — Arabic & English
-
----
-
-## 📦 Open Source
-
-[![MKV Muxing Batch GUI](https://img.shields.io/badge/MKV%20Muxing%20Batch%20GUI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yaser01/mkv-muxing-batch-gui)
-![Stars](https://img.shields.io/github/stars/yaser01/mkv-muxing-batch-gui?style=for-the-badge&logo=github)
-![Downloads](https://img.shields.io/github/downloads/yaser01/mkv-muxing-batch-gui/total?style=for-the-badge)
-
-A desktop app for batch muxing MKV files — merge subtitles, audio tracks, and attachments in bulk with a clean GUI.
-
----
-
-## 📫 Reach Me
-
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yaser01)
-[![Telegram Channel](https://img.shields.io/badge/Telegram_Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yaser01_projects)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yaser01)
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaser01/yaser01/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/yaser01/yaser01/output/snake-light.svg" width="100%" alt="A snake eating the squares of my GitHub contribution graph">
+</picture>
+</p>
